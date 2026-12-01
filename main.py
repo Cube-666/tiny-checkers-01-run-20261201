@@ -29,7 +29,7 @@ def J(f,p,c,o,h,l,a,k,s,z):
   if t>=0 and not o>>t&1 and h>>q&1:
    n=1;v=c|1<<q
    if not k and(t>=28 if s==0 else t<4):z.append(f|t<<5|v<<10|1<<42)
-   else:J(f,t,v,o&~1<<q,h&~1<<q,l,a,k,s,z)
+   else:J(f,t,v,o&~(1<<q),h&~(1<<q),l,a,k,s,z)
  if not n and c:z.append(f|p<<5|c<<10)
 def G(b,w,k,s):
  u=b if s==0 else w;h=w if s==0 else b;o=b|w;z=[]
@@ -46,7 +46,7 @@ def G(b,w,k,s):
  return y
 def A(b,w,k,s,m):
  f=m&31;t=m>>5&31;c=m>>10&M;u,v=(b,w)if s==0 else(w,b)
- u=u&~1<<f|1<<t;v&=~c;q=k&~c&~1<<f
+ u=u&~(1<<f)|1<<t;v&=~c;q=k&~c&~(1<<f)
  if m>>42&1 or k>>f&1:q|=1<<t
  return(u,v,q)if s==0 else(v,u,q)
 def V(b,w,k,s,y):
