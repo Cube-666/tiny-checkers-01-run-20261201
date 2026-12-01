@@ -57,7 +57,7 @@ def V(b,w,k,s,y):
    l=m&-m;i=l.bit_length()-1;m^=l;j=i if g>0 else 31-i
    v+=g*(155+PK[j])if k>>i&1 else g*(100+PM[j])
  return v+2*y if s==0 else 2*y-v
-TT={};KI=[0]*512;HI=[0]*2048;NN=0;NL=40000;AB=0
+TT={};KI=[0]*512;HI=[0]*2048;NN=0;NL=16000;AB=0
 def N(b,w,k,s,q,d,a,be,y):
  global NN,AB
  NN+=1
